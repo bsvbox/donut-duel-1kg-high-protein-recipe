@@ -2,7 +2,7 @@ import { mkdirSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 
 // One complete donut recipe for 1 kg of high-protein flour.
 // Deterministic: no input, no network, no randomness, no clock.
-// Writes exactly one UTF-8 text (964 characters) to /output/entry.txt.
+// Writes exactly one UTF-8 text (964 characters) to /output/entry.txt. No input, no network, no clock.
 const RECIPE: string = `1 KG HIGH-PROTEIN DONUTS (24 pcs)
 
 Dough: 1 kg high-protein flour, 11 g instant yeast, 120 g sugar, 2 eggs (100 g), 450 ml warm milk, 80 g butter, 15 g salt.
